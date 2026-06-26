@@ -1,0 +1,9 @@
+=== VALIDACION RESTCONF ===
+Fecha: 2026-06-26 02:34:35.038562 | VM: labvm
+===========================
+[OK] Hostname verificado vía JSON.
+[OK] IP Loopback verificada vía JSON.
+[OK] Descripción WAN verificada vía JSON.
+[OK] Servidor NTP verificado vía JSON.
+
+RESULTADO GLOBAL: CONFORME (4/4 OK)
