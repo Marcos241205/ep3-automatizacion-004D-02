@@ -1,0 +1,10 @@
+=== VALIDACION NETCONF ===
+Script: validacion_netconf.py | Fecha: 2026-06-26 02:21:03.731213 | VM: labvm
+==========================
+[OK] Hostname Corporativo coincide.
+[OK] IP Loopback coincide.
+[OK] Mascara Loopback coincide.
+[OK] Descripcion WAN coincide.
+[OK] Servidor NTP coincide.
+
+RESULTADO GLOBAL: CONFORME (5/5 OK)
