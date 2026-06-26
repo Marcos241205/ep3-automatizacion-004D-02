@@ -1,0 +1,53 @@
+---
+- name: Playbook de Aprovisionamiento Corporativo
+  hosts: all
+  gather_facts: no
+  vars_files:
+    - ../vars/vars_004D-02.yaml
+
+  tasks:
+    - name: 1. Respaldar running-config previa al cambio (E8)
+      ios_command:
+        commands: show running-config
+      register: backup_raw
+
+    - name: Guardar archivo de respaldo
+      copy:
+        content: "{{ backup_raw.stdout[0] }}"
+        dest: "./respaldo/backup_004D-02.cfg"
+      delegate_to: localhost
+      changed_when: false
+
+    - name: 2. Habilitar servicios de automatizacion (E7b)
+      ios_config:
+        lines:
+          - netconf-yang
+          - restconf
+          - ip http secure-server
+
+    - name: 3. Configurar Hostname Corporativo (E7c)
+      ios_config:
+        lines:
+          - hostname RTR-DCSUR
+
+    - name: 4. Configurar Banner de Acceso (E7c)
+      ios_banner:
+        banner: login
+        text: "{{ router.banner }}"
+
+    - name: 5. Configurar Servidor NTP (E7c)
+      ios_config:
+        lines:
+          - ntp server 8.8.8.8
+
+    - name: 6. Configurar descripcion en interfaz WAN (E7c)
+      ios_config:
+        parents: interface GigabitEthernet1
+        lines:
+          - description Enlace-WAN-Valparaiso
+
+    - name: 7. Crear e integrar Interfaz Loopback (E7c)
+      ios_config:
+        parents: interface Loopback10
+        lines:
+          - ip address 10.4.2.1 255.255.255.0
