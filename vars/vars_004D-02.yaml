@@ -1,0 +1,17 @@
+alumno:
+  codigo: "004D-02"
+  nombre: "Necul Lefio Marcos Williams"
+cliente:
+  empresa: "DataCenter Sur SpA"
+  hostname: "RTR-DCSUR"
+router:
+  ip: "192.168.56.102"
+  usuario: "cisco"
+  password: "cisco123!"
+  loopback_id: 10
+  loopback_ip: "10.4.2.1"
+  loopback_mask: "255.255.255.0"
+  loopback_prefix: "24"
+  descripcion_wan: "Enlace-WAN-Valparaiso"
+  banner: "ACCESO RESTRINGIDO - DCSUR"
+  ntp_server: "8.8.8.8"
