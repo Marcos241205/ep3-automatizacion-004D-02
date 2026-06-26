@@ -1,0 +1,15 @@
+devices:
+  RTR-DCSUR:
+    alias: CSR1kv
+    os: iosxe
+    type: router
+    credentials:
+      default:
+        username: cisco
+        password: cisco123!
+    connections:
+      cli:
+        protocol: ssh
+        arguments: -o KexAlgorithms=diffie-hellman-group14-sha1
+        ip: 192.168.56.102
+        port: 22

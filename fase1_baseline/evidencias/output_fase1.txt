@@ -1,0 +1,34 @@
+=== BASELINE SNAPSHOT ===
+Alumno 004D-02
+Fecha: Fri 26 Jun 2026 01:56:52 AM UTC
+Host : labvm
+=========================
+
+Learning '['interface', 'platform', 'routing']' on devices '['CSR1kv']'
+[33mDevice CSR1kv Connection arguments is type <class 'str'>, expecting dictionary.[0m[39m
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:07<00:15,  7.59s/it] 67%|██████▋   | 2/3 [00:26<00:10, 10.89s/it]100%|██████████| 3/3 [00:27<00:00,  7.93s/it]100%|██████████| 3/3 [00:27<00:00,  9.07s/it]+==============================================================================+
+| Genie Learn Summary for device CSR1kv                                        |
++==============================================================================+
+|  Connected to CSR1kv                                                         |
+|  -   Log: evidencias/baseline_004D-02/connection_CSR1kv.txt                  |
+|------------------------------------------------------------------------------|
+|  Learnt feature 'interface'                                                  |
+|  -  Ops structure:                                                           |
+| evidencias/baseline_004D-02/interface_iosxe_CSR1kv_ops.txt                   |
+|  -  Device Console:                                                          |
+| evidencias/baseline_004D-02/interface_iosxe_CSR1kv_console.txt               |
+|------------------------------------------------------------------------------|
+|  Learnt feature 'platform'                                                   |
+|  -  Ops structure:  evidencias/baseline_004D-02/platform_iosxe_CSR1kv_ops.txt |
+|  -  Device Console:                                                          |
+| evidencias/baseline_004D-02/platform_iosxe_CSR1kv_console.txt                |
+|------------------------------------------------------------------------------|
+|  Learnt feature 'routing'                                                    |
+|  -  Ops structure:  evidencias/baseline_004D-02/routing_iosxe_CSR1kv_ops.txt |
+|  -  Device Console:                                                          |
+| evidencias/baseline_004D-02/routing_iosxe_CSR1kv_console.txt                 |
+|==============================================================================|
+
+
+
+
